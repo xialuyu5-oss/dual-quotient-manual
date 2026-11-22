@@ -1,6 +1,6 @@
 # Dual Quotient Training Manual
 
-[简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md) · [日本語](README.ja.md)
+**English** · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Deutsch](README.de.md)
 
 **From cleverness to wisdom; from tools and techniques to systems and understanding.**
 

@@ -1,6 +1,6 @@
 # 双商トレーニング手冊
 
-[简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md) · [日本語](README.ja.md)
+[English](README.md) · **日本語** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Deutsch](README.de.md)
 
 **賢さから知恵へ。道具と技術から、仕組みと根本の理解へ。**
 

@@ -1,241 +1,161 @@
-# 双商训练手册
+# Dual Quotient Training Manual
 
-[简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md) · [日本語](README.ja.md)
+**English** · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Deutsch](README.de.md)
 
-**从聪明到智慧，从术器到道法。**
+**From cleverness to wisdom; from tools and techniques to systems and understanding.**
 
-把思考、情绪与人际关系放进同一张训练地图：通过 **18 篇手册、24 题自测、每日与每周打卡**，把读到的道理变成可以反复练习的行动。
+An interactive handbook connecting clear thinking, emotional awareness and relationships through **18 chapters, a 24-question self-assessment and daily/weekly practice**.
 
-> **制作方式：本项目由 Cursor Vibe Coding 作成，使用模型 Fable5.1。**
+> **Created with Cursor Vibe Coding, using the Fable5.1 model.**
 
-[在线网页版](https://xialuyu5-oss.github.io/dual-quotient-manual/) · [界面预览](#界面预览) · [开始阅读](content/00-preface.md) · [一页纸总纲](content/17-one-page.md) · [功能介绍](#功能介绍) · [本地运行](#本地运行) · [源码结构](#源码结构)
+> **Read and use it directly in your browser:** [Open the English web app](https://xialuyu5-oss.github.io/dual-quotient-manual/en/). No download, installation, account or API key required.
 
-> **可直接网页浏览：** [打开双商训练手册网页版](https://xialuyu5-oss.github.io/dual-quotient-manual/)，无需下载、安装或输入命令。
+[Read the preface](content/en/00-preface.md) · [One-page overview](content/en/17-one-page.md) · [Windows download](https://github.com/xialuyu5-oss/dual-quotient-manual/releases/tag/v0.4.0)
 
-## 实践工坊：独立扩展页面
+## Nine complete app languages
 
-**[直接打开实践工坊](https://xialuyu5-oss.github.io/dual-quotient-manual/zh-CN/workshop/)**，也可从顶部导航进入。原有手册页面保持原有内容，新增内容在工坊持续扩展，九种语言均可使用。
+The interface, all chapters, questions, result explanations and practice instructions are translated. Use the language selector to keep reading the same chapter in another language. Saved assessments and practice records are shared across languages within the same browser and site.
 
-- **8 个场景案例**：临时加需求、会议批评、延期预警、贡献归属、倾听、拒绝过度帮忙、团队分歧与沉没成本。选择回应后查看收益、代价和适用条件，并打开对应练习表。案例为常见情境的虚构示例。
-- **4 份可填写练习表**：决策日志、情绪日记、困难对话准备表、利益与边界地图。各有自动保存的草稿，支持保存历史快照、回看与载入、Markdown 导出、JSON 备份导入导出。
-- **6 个专题**：需要与立场、行为激励、决定权、协商选项、行动边界、升级与退出。每篇包含核心观点、三个问题、例子与适用边界。
-
-填写内容仅存于当前浏览器，不上传；切换语言共用记录，用户原文保持不变。内容扩展方法见 [工坊维护说明](docs/workshop-content.md)。
-
-## Windows 免安装版
-
-**[下载 v0.4.0 Windows 免安装包](https://github.com/xialuyu5-oss/dual-quotient-manual/releases/tag/v0.4.0)**
-
-下载 `windows-x64.zip` → 完整解压 → 双击 **双商训练手册.exe**，浏览器会自动打开。无需安装 Node.js，也无需输入命令。使用期间保留启动窗口，关闭窗口即可退出。
-
-- 面向 Windows 10/11 x64，使用系统 .NET Framework 4.x；请保留随包附带的 `app`、`runtime` 文件夹。
-- 阅读、自测和打卡可离线使用，免安装版使用本机字体。
-- 启动窗口跟随 Windows 界面语言；网页顶部可随时切换九种语言。
-- 记录保存在当前浏览器，固定地址为 `http://127.0.0.1:43119/`。换浏览器、清除网站数据或使用隐私模式可能丢失记录；旧开发地址的记录不会自动迁移。
-- 启动器未进行代码签名，Windows 可能显示未知发布者提示。
-- 开发者可在 Windows x64、安装 Node.js 并执行 `npm ci` 后，运行 `npm run package:windows` 生成压缩包；产物位于 `dist/`。打包使用系统 .NET Framework C# 编译器，并获取对应 Node.js 版本的官方许可证。
-
-## 界面预览
-
-以下为本地实际运行的界面截图，日课中的完成状态为演示数据。
-
-### 首页
-
-![双商训练手册首页：从聪明到智慧，从术器到道法](docs/screenshots/home.jpg)
-
-<details>
-<summary>查看自测与日课界面</summary>
-
-### 自测
-
-![二十四题自测：按实际做法的频率选择答案](docs/screenshots/assessment.jpg)
-
-### 日课
-
-![日课打卡：每日练习、连续完成天数与近十四天记录](docs/screenshots/practice.jpg)
-
-</details>
-
-## 这是什么
-
-「双商训练手册」是一本成长手册，也是一个配套的多语言阅读、自测与习惯打卡网站。它关注两个相互连接的问题：**如何看清事情，如何理解自己与他人。**
-
-## 九种语言，全文可读
-
-界面、18 篇正文、24 道题目、结果说明和日常练习均提供以下语言。使用页面顶部的语言选择器，切换后继续阅读同一章；同一浏览器、同一站点的已保存自测与打卡记录共用。
-
-| 语言 | 直接网页浏览 | GitHub 正文 |
+| Language | Web app | Markdown chapters |
 | --- | --- | --- |
-| 简体中文 | [打开](https://xialuyu5-oss.github.io/dual-quotient-manual/zh-CN/) | [阅读](content/) |
-| 繁體中文 | [開啟](https://xialuyu5-oss.github.io/dual-quotient-manual/zh-TW/) | [閱讀](content/zh-TW/) |
+| 简体中文 | [Open](https://xialuyu5-oss.github.io/dual-quotient-manual/zh-CN/) | [Read](content/) |
+| 繁體中文 | [Open](https://xialuyu5-oss.github.io/dual-quotient-manual/zh-TW/) | [Read](content/zh-TW/) |
 | English | [Open](https://xialuyu5-oss.github.io/dual-quotient-manual/en/) | [Read](content/en/) |
-| 日本語 | [開く](https://xialuyu5-oss.github.io/dual-quotient-manual/ja/) | [読む](content/ja/) |
-| 德语 · Deutsch | [Öffnen](https://xialuyu5-oss.github.io/dual-quotient-manual/de/) | [Lesen](content/de/) |
-| 俄语 · Русский | [Открыть](https://xialuyu5-oss.github.io/dual-quotient-manual/ru/) | [Читать](content/ru/) |
-| 韩国语 · 한국어 | [打开](https://xialuyu5-oss.github.io/dual-quotient-manual/ko/) | [阅读](content/ko/) |
-| 西班牙语 · Español | [Abrir](https://xialuyu5-oss.github.io/dual-quotient-manual/es/) | [Leer](content/es/) |
-| Français | [Ouvrir](https://xialuyu5-oss.github.io/dual-quotient-manual/fr/) | [Lire](content/fr/) |
+| 日本語 | [Open](https://xialuyu5-oss.github.io/dual-quotient-manual/ja/) | [Read](content/ja/) |
+| Deutsch | [Open](https://xialuyu5-oss.github.io/dual-quotient-manual/de/) | [Read](content/de/) |
+| Русский | [Open](https://xialuyu5-oss.github.io/dual-quotient-manual/ru/) | [Read](content/ru/) |
+| 한국어 | [Open](https://xialuyu5-oss.github.io/dual-quotient-manual/ko/) | [Read](content/ko/) |
+| Español | [Open](https://xialuyu5-oss.github.io/dual-quotient-manual/es/) | [Read](content/es/) |
+| Français | [Open](https://xialuyu5-oss.github.io/dual-quotient-manual/fr/) | [Read](content/fr/) |
 
-原有中文网址继续可用。GitHub 介绍页提供简体中文、繁体中文、English、日本語四版。译文为本项目整理，欢迎提出具体的译文修正。
+Existing Chinese URLs remain available. Repository introductions are provided in Simplified Chinese, Traditional Chinese, English and Japanese. Concrete translation corrections are welcome.
 
-手册用“道、法、术、器”组织两条训练路径。训练从具体工具与技法开始，逐步走向稳定的行为系统与判断力：
+## Practice workshop: a separate space to grow
 
-| 层次 | 智商之路：思考与判断 | 情商之路：情绪与关系 |
-| --- | --- | --- |
-| **器 · 工具** | 笔记、清单、决策日志、思维模型 | 情绪词汇、身体觉察、情绪日记、关系账本 |
-| **术 · 技法** | 定义问题、逆向思考、概率判断、钢人练习 | 命名情绪、倾听复述、表达需要、反馈与修复 |
-| **法 · 系统** | 固定复盘、分级决策、学习循环、个人原则 | 情绪节律、关系维护、冲突协议、日省 |
-| **道 · 心性** | 承认未知、长期视角、承担后果 | 自知、理解他人、保持稳定 |
+**[Open the practice workshop](https://xialuyu5-oss.github.io/dual-quotient-manual/en/workshop/)** or use the top navigation. Existing handbook pages retain their content; new material grows in this separate page, available in all nine languages.
 
-这里的“智商／情商”是手册组织思考与关系训练的框架。**自测用于自我反思，不是标准化 IQ／EQ 测验，也不提供能力提升的效果保证。**
+- **8 fictional everyday cases**: late scope changes, public criticism, delay warnings, credit, listening, helping too much, team disagreement and sunk costs. Choose a response, examine trade-offs and open its matching worksheet.
+- **4 fillable worksheets**: decision journal, emotion journal, difficult conversation planner, and interests and boundaries map. Each has an automatic draft, saved snapshots, history review and loading, Markdown export, and JSON backup import/export.
+- **6 topics**: needs behind positions, incentives, decision authority, negotiation, action boundaries, and escalation or exit. Each includes an explanation, three questions, an example and limits of application.
 
-## 功能介绍
+Your writing stays in this browser and is not uploaded. Languages share records without translating your text. See the [content extension guide](docs/workshop-content.md) for maintenance details.
 
-### 阅读：按章节，也按自己的薄弱环节
+## Windows portable edition
 
-- 每种语言 18 篇 Markdown 文章，覆盖概念地图、两条训练路径、日常练习、常见陷阱与参考书单。
-- 首页提供八格矩阵和“见器、习术、立法、悟道”四个阶段的说明。
-- 阅读页支持桌面侧栏目录、移动端抽屉目录、预计阅读时间和上一篇／下一篇导航。
-- 暖纸色背景、衬线正文与分层色标，语言切换同步调整文字、日期和数字显示。
-- 无需启动网站，也可以直接在 GitHub 阅读 [`content/`](content/) 中的全文。
+[Download v0.4.0 for Windows x64](https://github.com/xialuyu5-oss/dual-quotient-manual/releases/tag/v0.4.0), fully extract `windows-x64.zip`, then double-click **双商训练手册.exe**. The handbook opens in your browser. Keep the launcher window open while using it; closing it stops the local service.
 
-### 自测：从实际做法找到练习入口
+- No separate Node.js installation or commands. Reading, assessment and practice work offline with system fonts.
+- Windows 10/11 x64 with the system .NET Framework 4.x. Keep the bundled `app` and `runtime` folders alongside the launcher.
+- The launcher follows the Windows display language; the web interface offers all nine languages.
+- The local address remains `http://127.0.0.1:43119/`, preserving records from the previous portable version when using the same browser. Web, development and portable addresses have separate storage.
+- The launcher is unsigned. Windows may show an unknown-publisher notice.
 
-- 24 题，分 4 组；按“从不”到“总是”的 5 档频率作答。
-- 每个“路径 × 层次”包含 3 题，结果展示八格分布、各路径的当前训练阶段和薄弱环节。
-- 根据预设规则给出失衡模式提示，以及对应章节与练习建议。
-- 本机最多保留最近 8 次结果，并在结果页展示与上次结果的变化。
+## Screenshots
+
+Actual application screenshots; the practice completion shown is demonstration data. The images below show the original Chinese interface.
+
+![Home page with the four-level training map](docs/screenshots/home.jpg)
 
 <details>
-<summary>自测如何计算</summary>
+<summary>Assessment and practice screens</summary>
 
-每格取对应 3 题的均值。阶段判断从“器”到“道”依次检查，以 3.5 为阈值，将第一个未达到阈值的层次作为当前训练阶段；全部达到时返回“悟道”。失衡模式由层次或路径之间的均值差触发。
+![The self-assessment asks about actual behavior](docs/screenshots/assessment.jpg)
 
-这些阈值是项目中的启发式规则，源码未附标准化量表、常模或效度验证材料。详细规则见 [`src/lib/assessment.ts`](src/lib/assessment.ts)。
+![Daily practice, streaks and recent activity](docs/screenshots/practice.jpg)
 
 </details>
 
-### 日课：让阅读进入日常
+## What it is
 
-- **每日 5 项**：晨间三问、一次情绪命名、一条决策日志、读一段、晚间复盘。
-- **每周 6 项**：日志回顾、关系维护、深度对话、逆向练习、技法回顾、下周重点。
-- 展示连续完成天数、累计完成天数和近 14 天记录；当天 5 项全部完成才计为一个完成日。
-- 每项练习链接到相关章节；支持确认后清除打卡记录。
+Two connected questions guide the handbook: **How do we see situations clearly, and how do we understand ourselves and others?** The Chinese concepts Dao, Fa, Shu and Qi organize both paths:
 
-建议从[序言](content/00-preface.md)与[自知](content/03-know-thyself.md)开始，再做一次自测、选择一个薄弱环节，每天练习一项。
+| Level | Thinking and judgment | Emotions and relationships |
+| --- | --- | --- |
+| **Qi · Tools** | Notes, checklists, decision logs, models | Emotion vocabulary, body awareness, journals, relationship ledgers |
+| **Shu · Techniques** | Problem framing, inversion, probabilities, steelmanning | Naming feelings, listening, needs, feedback, repair |
+| **Fa · Systems** | Reviews, decision categories, learning cycles, principles | Emotional rhythms, relationship maintenance, conflict agreements, daily reflection |
+| **Dao · Understanding** | Recognizing ignorance, taking a long view, bearing consequences | Self-knowledge, humanity and steadiness |
 
-## 全书目录
+“IQ/EQ” here describes a framework for practice. **The assessment is a reflection tool, not a standardized intelligence test, clinical assessment or guarantee of improvement.**
 
-| 部分 | 章节 |
+## Features
+
+**Read:** Eighteen Markdown chapters per language, an eight-cell map, four development stages, estimated reading time, previous/next navigation, a desktop contents sidebar and a mobile drawer. You can also read all text directly on GitHub.
+
+**Assess:** Twenty-four questions in four groups, answered on a five-point frequency scale. Three questions contribute to each path/level cell. Results show the eight-cell profile, stages, possible imbalances and reading suggestions. The latest eight results stay in the browser, with comparison to the preceding result.
+
+**Practice:** Five daily items—morning questions, naming an emotion, a decision entry, reading and evening reflection—and six weekly items. Track streaks, total completed days and the last fourteen days. A day counts as complete only when all five daily items are done. Exercises link to relevant chapters; clearing practice history requires confirmation.
+
+<details>
+<summary>How scoring works</summary>
+
+Each cell is the mean of its three answers. Stages are checked from Qi upward using a threshold of 3.5; the first level below that threshold determines the current practice stage. If all pass, the stage is Dao. Differences between levels and paths trigger predefined imbalance patterns.
+
+These are heuristic project rules, without supplied population norms or psychometric validation. See [assessment.ts](src/lib/assessment.ts).
+
+</details>
+
+## Contents
+
+| Part | Chapters |
 | --- | --- |
-| 序 | [为什么聪明人常常不智慧](content/00-preface.md) |
-| 第一部 · 地图 | [聪明与智慧的分野](content/01-cleverness-and-wisdom.md) · [道法术器：修炼的四层地图](content/02-dao-fa-shu-qi.md) · [自知：先给自己定位](content/03-know-thyself.md) |
-| 第二部 · 智商之路 | [器：思考的工具箱](content/04-iq-qi.md) · [术：思维技法十二式](content/05-iq-shu.md) · [法：认知系统的搭建](content/06-iq-fa.md) · [道：从知识到判断](content/07-iq-dao.md) |
-| 第三部 · 情商之路 | [器：情绪的工具箱](content/08-eq-qi.md) · [术：人际技法十二式](content/09-eq-shu.md) · [法：关系与心性的系统](content/10-eq-fa.md) · [道：仁、定、明](content/11-eq-dao.md) |
-| 第四部 · 合一 | [双商合一：判断力的诞生](content/12-integration.md) · [从术器到道法的跃迁](content/13-transition.md) · [修炼计划](content/14-practice-plan.md) · [聪明人的十二个陷阱与解药](content/15-traps.md) |
-| 附录 | [书单与出处](content/16-reading-list.md) · [一页纸总纲](content/17-one-page.md) |
+| Preface | [Why clever people are often not wise](content/en/00-preface.md) |
+| I · Map | [Cleverness and wisdom](content/en/01-cleverness-and-wisdom.md) · [Four levels](content/en/02-dao-fa-shu-qi.md) · [Know yourself](content/en/03-know-thyself.md) |
+| II · Thinking | [Tools](content/en/04-iq-qi.md) · [Techniques](content/en/05-iq-shu.md) · [Systems](content/en/06-iq-fa.md) · [Judgment](content/en/07-iq-dao.md) |
+| III · Emotions | [Tools](content/en/08-eq-qi.md) · [Techniques](content/en/09-eq-shu.md) · [Systems](content/en/10-eq-fa.md) · [Humanity, steadiness, clarity](content/en/11-eq-dao.md) |
+| IV · Integration | [Joining the paths](content/en/12-integration.md) · [Transition](content/en/13-transition.md) · [Practice plan](content/en/14-practice-plan.md) · [Twelve traps](content/en/15-traps.md) |
+| Appendices | [Reading and sources](content/en/16-reading-list.md) · [One-page overview](content/en/17-one-page.md) |
 
-## 本地运行
+## Run and build
 
-需要 **Node.js 20.9.0 或更高版本**及 npm。在项目目录执行：
+Requires **Node.js 20.9 or newer** and npm:
 
 ```bash
 npm ci
 npm run dev
 ```
 
-打开 [http://localhost:43117](http://localhost:43117)。无需配置数据库、登录账号或 AI API Key。
+Open [localhost:43117](http://localhost:43117). No database, login or AI service configuration is needed.
 
-| 命令 | 用途 |
+| Command | Purpose |
 | --- | --- |
-| `npm run dev` | 启动开发服务器，端口 `43117` |
-| `npm run build` | 生产构建，预生成手册章节页面 |
-| `npm run start` | 运行生产构建，端口 `43117`；需先执行 build |
-| `npm run lint` | 运行 ESLint |
-| `npm run test:i18n` | 检查九套文案、占位符、18 篇章节及稳定路径 |
-| `npm run test:portable` | 检查本机静态服务器 |
-| `npm run package:windows` | 构建并打包 Windows x64 免安装版 |
+| `npm run dev` | Development server on port 43117 |
+| `npm run build` | Validate all languages, then build |
+| `npm run start` | Run the normal server build on port 43117 |
+| `npm run lint` | ESLint |
+| `npm run test:i18n` | Locale paths, messages, placeholders and chapter parity |
+| `npm run test:portable` | Local static-server tests |
+| `npm run package:windows` | Windows x64 portable ZIP under `dist/` |
 
-生产运行：
+For normal production hosting, run `npm run build` then `npm run start`. For static output, set `GITHUB_PAGES=1` to export to `out/` with the repository path prefix, or `DQ_PORTABLE=1` to export to `.next-portable/`. Static exports do not use `npm run start`.
 
-```bash
-npm run build
-npm run start
-```
+The [Pages workflow](.github/workflows/deploy-pages.yml) checks and publishes the complete static website after updates to `main`. Windows packaging uses the system C# compiler and bundles Node.js with its official license and dependency notices.
 
-已配置 GitHub Pages 自动部署：[部署工作流](.github/workflows/deploy-pages.yml) 在 `main` 更新后检查所有语言并生成静态网站。网页不需要数据库或运行中的 Node.js 服务器。设置 `GITHUB_PAGES=1` 后运行 `npm run build` 可生成带项目路径前缀的 `out/`；`DQ_PORTABLE=1` 则生成免安装版使用的 `.next-portable/`。这两种导出无需运行 `npm run start`。
+## Data and network behavior
 
-## 数据保存与联网说明
+- Assessment history and practice records use this browser's site-specific `localStorage`. There is no account, database, result-upload endpoint or application analytics.
+- Unsubmitted assessment answers are not persistently saved. Browsers, devices and site addresses do not automatically synchronize; clearing site data removes records. Workshop drafts and records support backup import/export. Assessment and daily-practice history do not yet support backups.
+- The web version requests Noto fonts from Google Fonts and falls back to system fonts. The portable version uses system fonts without that request.
+- Cursor and Fable5.1 describe how the project was created. Scoring and recommendations use local rules; the running app does not call an AI model.
 
-- 自测结果与打卡记录保存在当前浏览器、当前站点的 `localStorage` 中；当前源码没有账号、数据库、结果上传接口或应用分析埋点。
-- 自测保留的是结果历史，未提交的答题进度不会持久保存。
-- 不同设备、浏览器或站点地址之间不会自动同步；清除站点数据会丢失记录。实践工坊支持草稿与练习记录的备份导入导出，自测和日课暂不支持备份。
-- 页面会向 **Google Fonts** 请求 Noto Serif SC／Noto Sans SC 字体，失败时回落到系统字体。因此，本地保存记录并不代表页面完全没有外部网络请求。
-- Cursor 与 Fable5.1 是项目的制作工具信息；应用中的评分与建议由本地规则生成，运行时不调用 AI 模型。
+## Source and contributions
 
-## 技术栈
-
-| 层面 | 实现 |
-| --- | --- |
-| 应用框架 | Next.js 16.3.5 · App Router · React 19.2.8 · TypeScript |
-| 样式与组件 | Tailwind CSS v4 · shadcn/ui · Base UI · Lucide |
-| 内容加载 | 本地 Markdown 文件 · `gray-matter` 解析 frontmatter |
-| 正文渲染 | `react-markdown` · `remark-gfm` · `remark-breaks` |
-| 交互与保存 | React 客户端组件 · `localStorage` |
-
-依赖的准确版本以 [`package-lock.json`](package-lock.json) 为准。
-
-## 源码结构
+Next.js 16.3.5, React 19.2.8, TypeScript, Tailwind CSS v4, shadcn/ui, Base UI and Lucide. Markdown uses `gray-matter`, `react-markdown`, `remark-gfm` and `remark-breaks`. Exact versions are in [package-lock.json](package-lock.json).
 
 ```text
-content/                          简体中文原文及八个译文子目录，每种 18 篇
-src/
-├── app/
-│   ├── [[...route]]/             旧中文路径、九语言静态路由与页面元数据
-│   └── globals.css               纸墨配色与阅读排版
-├── views/                       首页、目录、章节、自测与日课页面
-├── components/
-│   ├── assessment/              作答、结果与历史对比
-│   ├── practice/                日课、周课与完成统计
-│   └── ui/                      通用界面组件
-├── hooks/
-│   ├── use-local-storage.ts     本地存储状态与订阅
-│   └── use-now.ts               客户端时间
-└── lib/
-    ├── i18n/                    语言、路径、日期与九套界面词典
-    ├── content.ts               章节读取、排序与相邻章节
-    ├── taxonomy.ts              两条路径与四层地图的定义
-    ├── assessment.ts            24 题、评分与推荐规则
-    └── practice.ts              练习清单、日期与连续天数
+content/                  Chinese originals and eight translated folders
+src/app/[[...route]]/     Legacy and locale routes, layout and metadata
+src/views/                Home, contents, chapter, assessment and practice
+src/components/           Shared UI and interactive features
+src/lib/i18n/             Nine dictionaries, locale paths and formatting
+src/lib/content.ts        Chapter loading and reading order
+src/lib/assessment.ts     Questions, scoring and recommendations
+src/lib/practice.ts       Practice items, dates and streaks
+packaging/                Launcher, local server, tests and Windows build
 ```
 
-正文在构建时读取并预渲染；自测计算、语言切换、打卡交互与记录保存发生在浏览器中。Windows 启动器与本机静态服务器位于 `packaging/`。
+Chapters are prerendered during builds; interaction and storage happen in the browser. Edit Markdown frontmatter fields `label`, `title`, `subtitle` and `summary` for each language, keeping `slug`, `part`, `level` and `order` identical. All nine languages must contain the same chapters. Update every dictionary when adding a UI message and preserve named placeholders.
 
-## 修改内容
+The content loader caches files in-process: restart development if edits do not appear, and rebuild production output. Changes to chapter slugs must also update assessment/practice links. Builds reject missing translations instead of silently substituting Chinese.
 
-在 [`content/`](content/) 中编辑或新增 `.md` 文件，使用以下 frontmatter：
-
-```yaml
----
-slug: my-chapter
-label: 补充篇
-title: 章节标题
-subtitle: 章节副标题
-part: integration
-order: 18
-summary: 一句话摘要
----
-```
-
-- `slug` 对应 `/manual/my-chapter`，应保持唯一；`order` 控制目录与上一篇／下一篇的顺序。
-- `part` 可选 `preface`、`map`、`iq`、`eq`、`integration`、`appendix`。
-- `iq`／`eq` 部分还需设置 `level`，可选 `qi`、`shu`、`fa`、`dao`；八格矩阵每格对应一个章节。
-- 内容加载器含进程内缓存。修改内容后若页面未刷新，可重启开发服务器；生产环境需重新构建。
-- 新增或修改章节时，同步更新八个语言子目录，保持 `slug`、`part`、`level`、`order` 一致。界面词典位于 `src/lib/i18n/dictionaries/`，命名占位符应保持一致。构建会先检查所有九种语言，缺失不会静默回退成中文。
-- 题目与评分规则在 [`src/lib/assessment.ts`](src/lib/assessment.ts)，练习清单在 [`src/lib/practice.ts`](src/lib/practice.ts)。修改已引用章节的 `slug` 时，应同步更新相关链接与推荐映射。
-
-## 制作说明
-
-**本项目由 Cursor Vibe Coding 作成，使用模型 Fable5.1。**
-
-项目将中文手册、交互式自测与日常训练结合，用于探索 AI 辅助开发如何把一个内容想法做成可阅读、可交互、可持续使用的网页应用。
+**Created with Cursor Vibe Coding, using the Fable5.1 model.**
