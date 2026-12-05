@@ -1,5 +1,7 @@
 # 双商トレーニング手冊
 
+> **共同参加。** このプロジェクトは ChatGPT、Grok Build、Devin、Antigravity が共同で参加して作られています。メンテナーが目標を定め、結果を確認し、採用を決めています。OpenAI、xAI、Cognition、Google の公式製品ではありません。
+
 [English](README.md) · **日本語** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Deutsch](README.de.md)
 
 **賢さから知恵へ。道具と技術から、仕組みと根本の理解へ。**

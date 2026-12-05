@@ -1,5 +1,7 @@
 # Dual-Quotient-Trainingshandbuch
 
+> **Gemeinsame Beteiligung.** ChatGPT, Grok Build, Devin und Antigravity haben gemeinsam an diesem Projekt mitgewirkt. Die Maintainer setzen die Ziele, prüfen die Ergebnisse und entscheiden, was bleibt. Dies ist ein unabhängiges Projekt und kein offizielles Produkt von OpenAI, xAI, Cognition oder Google.
+
 [English](README.md) · **Deutsch** · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
 **Von Klugheit zu Weisheit; von Werkzeugen und Techniken zu Systemen und Urteilskraft.**

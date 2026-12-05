@@ -1,5 +1,7 @@
 # 雙商訓練手冊
 
+> **共同參與。** 本專案由 ChatGPT、Grok Build、Devin 與 Antigravity 共同參與完成。維護者設定目標、審閱結果，並決定最終取捨。這是獨立專案，並非 OpenAI、xAI、Cognition 或 Google 的官方產品。
+
 [簡體中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md) · [日本語](README.ja.md)
 
 **從聰明到智慧，從術器到道法。**
